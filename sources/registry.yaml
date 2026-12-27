@@ -1,0 +1,1114 @@
+# MX Family Experience Intelligence — Verified Source Registry
+# Only sources that passed strict reachability verification (HTTP 200 + >500 bytes + non-empty title) are included.
+schema_version: 1
+generated_at: "2026-12-27T00:59:11Z"
+verified_by: "scripts/verify_sources.py (curl)"
+verification_log: "sources/verified.json"
+
+jurisdictions:
+  primary: [KR, US, EU, UK, LATAM]
+  secondary: [SEA, MENA]
+  global: [GLOBAL]
+  excluded: [CN]
+
+cadence_policy:
+  daily: "뉴스룸·보도자료"
+  weekly: "규제기관, 앱스토어 연령·심사 정책, 개발자 문서, 제품·가족·보호자 기능, 가격·요금제, 프로모션, 안전·프라이버시 정책, 저널리즘"
+
+sources:
+  - id: google-blog-global
+    competitor: google
+    source_type: newsroom
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://blog.google/"
+    title: "News from Google | Google Product and Technology News and Stories"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:17Z"
+    verification_method: curl
+    notes: "Google 공식 블로그(The Keyword). 글로벌 제품·안전 정책 발표 1차 소스."
+  - id: google-blog-kr
+    competitor: google
+    source_type: newsroom
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://blog.google/intl/ko-kr/"
+    title: "Google Korea Blog | 구글코리아 블로그"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:17Z"
+    verification_method: curl
+    notes: "Google 한국 공식 블로그. 한국 규제·아동 안전·가족 기능 발표."
+  - id: google-family-link-global
+    competitor: google
+    source_type: product_family
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://families.google/familylink/"
+    title: "Google Family Link: 가족의 안전과 자녀 보호 기능을 위한 도구"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:17Z"
+    verification_method: curl
+    notes: "Google Family Link 공식 제품 페이지. 자녀 보호 기능 및 업데이트."
+  - id: google-family-link-kr
+    competitor: google
+    source_type: product_family
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://families.google/intl/ko/familylink/"
+    title: "Google Family Link: 가족의 안전과 자녀 보호 기능을 위한 도구"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:17Z"
+    verification_method: curl
+    notes: "Google Family Link 한국어 공식 페이지."
+  - id: google-families-support-child-account
+    competitor: google
+    source_type: family_service
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://support.google.com/families/answer/7101025"
+    title: "Family Link 시작하기 - Google For Families 고객센터"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:17Z"
+    verification_method: curl
+    notes: "Google 자녀 계정 생성 및 보호자 동의 지원 문서."
+  - id: google-safety-families
+    competitor: google
+    source_type: policy_safety
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://safety.google/families/"
+    title: "Google의 자녀 보호 기능 및 Family Link - 안전 센터"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:17Z"
+    verification_method: curl
+    notes: "Google Safety Center 가족·아동 안전 허브."
+  - id: google-privacy-policy
+    competitor: google
+    source_type: policy_safety
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://policies.google.com/privacy"
+    title: "개인정보처리방침 – 개인정보 보호 및 약관 – Google"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:17Z"
+    verification_method: curl
+    notes: "Google 개인정보처리방침 원문."
+  - id: google-play-families-policy
+    competitor: google
+    source_type: appstore_age_policy
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://support.google.com/googleplay/android-developer/answer/9893335"
+    title: "Google Play 가족 정책 - Play Console 고객센터"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:17Z"
+    verification_method: curl
+    notes: "Google Play Families 정책 및 연령 대상 심사 기준."
+  - id: google-play-content-ratings
+    competitor: google
+    source_type: appstore_age_policy
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://support.google.com/googleplay/answer/6209544"
+    title: "Google Play에 게시된 앱과 게임의 콘텐츠 등급 - Google Play 고객센터"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:18Z"
+    verification_method: curl
+    notes: "Google Play 국가별 앱·게임 콘텐츠 연령 등급 기준."
+  - id: google-one-plans
+    competitor: google
+    source_type: family_plan
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://one.google.com/about/plans"
+    title: "클라우드 스토리지 업그레이드를 위한 요금제 및 가격 책정 - Google One"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:18Z"
+    verification_method: curl
+    notes: "Google One 가족 공유 요금제 및 가격 정책."
+  - id: google-youtube-kids
+    competitor: google
+    source_type: family_service
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://www.youtubekids.com/"
+    title: "YouTube Kids"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:18Z"
+    verification_method: curl
+    notes: "YouTube Kids 공식 서비스 페이지."
+  - id: google-ads-transparency
+    competitor: google
+    source_type: ad_library
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://adstransparency.google.com/"
+    title: "광고 투명성 센터 (Google Ads Transparency Center)"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-26T16:34:37Z"
+    verification_method: stealth-web-fetcher (stealth)
+    notes: "Google Ads Transparency Center. 가족·키즈 캠페인 광고 라이브러리."
+  - id: google-android-dev-blog
+    competitor: google
+    source_type: developer_docs
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://android-developers.googleblog.com/"
+    title: "Android Developers Blog"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:18Z"
+    verification_method: curl
+    notes: "Android Developers 공식 블로그. OS 연령 신호·보호자 API 변경사항."
+  - id: apple-newsroom-us
+    competitor: apple
+    source_type: newsroom
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.apple.com/newsroom/"
+    title: "Newsroom - Apple"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:18Z"
+    verification_method: curl
+    notes: "Apple Newsroom(미국). 글로벌·미국 공식 발표 1차 소스."
+  - id: apple-newsroom-kr
+    competitor: apple
+    source_type: newsroom
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.apple.com/kr/newsroom/"
+    title: "Newsroom - Apple (KR)"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:18Z"
+    verification_method: curl
+    notes: "Apple Newsroom(한국)."
+  - id: apple-newsroom-uk
+    competitor: apple
+    source_type: newsroom
+    jurisdiction: UK
+    jurisdiction_priority: primary
+    country: GB
+    url: "https://www.apple.com/uk/newsroom/"
+    title: "Newsroom - Apple (UK)"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:19Z"
+    verification_method: curl
+    notes: "Apple Newsroom(영국)."
+  - id: apple-newsroom-latam
+    competitor: apple
+    source_type: newsroom
+    jurisdiction: LATAM
+    jurisdiction_priority: primary
+    country: LA
+    url: "https://www.apple.com/la/newsroom/"
+    title: "Newsroom - Apple (LA)"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:19Z"
+    verification_method: curl
+    notes: "Apple Newsroom(남미 스페인어권)."
+  - id: apple-families-us
+    competitor: apple
+    source_type: product_family
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.apple.com/families/"
+    title: "Child Safety - Apple"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:19Z"
+    verification_method: curl
+    notes: "Apple Families 공식 제품 페이지. 자녀 보호·가족 공유 포지셔닝."
+  - id: apple-families-kr
+    competitor: apple
+    source_type: product_family
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.apple.com/kr/families/"
+    title: "자녀 안전 - Apple (KR)"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:19Z"
+    verification_method: curl
+    notes: "Apple 가족 기능 한국어 공식 페이지."
+  - id: apple-family-sharing-us
+    competitor: apple
+    source_type: family_service
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.apple.com/family-sharing/"
+    title: "Family Sharing - Apple"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:19Z"
+    verification_method: curl
+    notes: "Apple Family Sharing(가족 공유) 상세 안내 페이지."
+  - id: apple-one-us
+    competitor: apple
+    source_type: family_plan
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.apple.com/apple-one/"
+    title: "Apple One - Apple"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:20Z"
+    verification_method: curl
+    notes: "Apple One 가족·프리미어 번들 요금제."
+  - id: apple-child-safety
+    competitor: apple
+    source_type: policy_safety
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://www.apple.com/child-safety/"
+    title: "Child Safety - Apple"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:20Z"
+    verification_method: curl
+    notes: "Apple Child Safety(Communication Safety 등 아동 보호 기술·정책)."
+  - id: apple-support-parental-controls
+    competitor: apple
+    source_type: product_family
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://support.apple.com/en-us/105121"
+    title: "Set up parental controls to manage your child's iPhone or iPad - Apple Support"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:20Z"
+    verification_method: curl
+    notes: "Apple 공식 지원 문서: iPhone/iPad 보호자 통제 및 Screen Time."
+  - id: apple-support-child-account
+    competitor: apple
+    source_type: family_service
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://support.apple.com/en-us/102617"
+    title: "Create an Apple Account for your child or teen - Apple Support"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:20Z"
+    verification_method: curl
+    notes: "Apple 공식 지원 문서: 자녀용 Apple Account 생성."
+  - id: apple-appstore-review-guidelines
+    competitor: apple
+    source_type: appstore_age_policy
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.apple.com/app-store/review/guidelines/"
+    title: "App Review Guidelines - Apple Developer"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:20Z"
+    verification_method: curl
+    notes: "Apple App Store Review Guidelines (Kids 카테고리·연령 등급·심사 규칙)."
+  - id: apple-familycontrols-docs
+    competitor: apple
+    source_type: developer_docs
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.apple.com/documentation/familycontrols"
+    title: "Family Controls | Apple Developer Documentation"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:20Z"
+    verification_method: curl
+    notes: "Apple FamilyControls 프레임워크 개발자 문서."
+  - id: apple-edu-store-us
+    competitor: apple
+    source_type: promotion
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.apple.com/us-edu/store"
+    title: "Education Pricing and Student Discounts - Education - Apple"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:21Z"
+    verification_method: curl
+    notes: "Apple 미국 교육 할인 스토어."
+  - id: xiaomi-privacy-global
+    competitor: xiaomi
+    source_type: policy_safety
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://privacy.mi.com/all/en_US/"
+    title: "Privacy at Xiaomi"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:21Z"
+    verification_method: curl
+    notes: "Xiaomi 글로벌 개인정보처리방침(아동 개인정보 보호 조항 포함)."
+  - id: xiaomi-trust-center
+    competitor: xiaomi
+    source_type: policy_safety
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://trust.mi.com/"
+    title: "Xiaomi Trust Center"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:21Z"
+    verification_method: curl
+    notes: "Xiaomi Trust Center. 글로벌 보안·프라이버시·컴플라이언스 공지."
+  - id: xiaomi-hyperos-global
+    competitor: xiaomi
+    source_type: product_family
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://www.mi.com/global/hyperos/"
+    title: "HyperOS4 - Xiaomi Global"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:21Z"
+    verification_method: curl
+    notes: "Xiaomi HyperOS 글로벌 공식 제품 페이지."
+  - id: xiaomi-global-discover
+    competitor: xiaomi
+    source_type: newsroom
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://www.mi.com/global/discover/list"
+    title: "Discover | Xiaomi Global"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:22Z"
+    verification_method: curl
+    notes: "Xiaomi 글로벌 Discover/뉴스룸."
+  - id: xiaomi-kr-store
+    competitor: xiaomi
+    source_type: promotion
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.mi.com/kr/"
+    title: "Xiaomi® Korea | Xiaomi 공식 웹사이트"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:22Z"
+    verification_method: curl
+    notes: "Xiaomi 한국 공식 사이트 및 프로모션."
+  - id: xiaomi-uk-site
+    competitor: xiaomi
+    source_type: promotion
+    jurisdiction: UK
+    jurisdiction_priority: primary
+    country: GB
+    url: "https://www.mi.com/uk/"
+    title: "Xiaomi® UK | Buy Mobiles, Watches, Smart Electronics Online"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:23Z"
+    verification_method: curl
+    notes: "Xiaomi 영국 공식 사이트."
+  - id: xiaomi-mx-latam
+    competitor: xiaomi
+    source_type: promotion
+    jurisdiction: LATAM
+    jurisdiction_priority: primary
+    country: MX
+    url: "https://www.mi.com/mx/"
+    title: "Xiaomi México Oficial- Descubre tu nuevo celular aquí"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:23Z"
+    verification_method: curl
+    notes: "Xiaomi 멕시코(LATAM) 공식 사이트."
+  - id: xiaomi-sg-sea
+    competitor: xiaomi
+    source_type: promotion
+    jurisdiction: SEA
+    jurisdiction_priority: secondary
+    country: SG
+    url: "https://www.mi.com/sg/"
+    title: "Xiaomi Singapore | Xiaomi Official Website"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:23Z"
+    verification_method: curl
+    notes: "Xiaomi 싱가포르(SEA) 공식 사이트."
+  - id: xiaomi-ae-mena
+    competitor: xiaomi
+    source_type: promotion
+    jurisdiction: MENA
+    jurisdiction_priority: secondary
+    country: AE
+    url: "https://www.mi.com/ae/"
+    title: "Xiaomi® United Arab Emirates | Xiaomi Official Online"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:24Z"
+    verification_method: curl
+    notes: "Xiaomi UAE(MENA) 공식 사이트."
+  - id: huawei-newsroom-global
+    competitor: huawei
+    source_type: newsroom
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://consumer.huawei.com/en/press/news/"
+    title: "HUAWEI News - HUAWEI Global"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:24Z"
+    verification_method: curl
+    notes: "Huawei Consumer 글로벌 공식 뉴스룸."
+  - id: huawei-trust-center
+    competitor: huawei
+    source_type: policy_safety
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://www.huawei.com/en/trust-center"
+    title: "Trust Center - Huawei"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:24Z"
+    verification_method: curl
+    notes: "Huawei Trust Center 글로벌 보안·프라이버시 허브."
+  - id: huawei-privacy-policy-global
+    competitor: huawei
+    source_type: policy_safety
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://consumer.huawei.com/en/privacy/privacy-policy/"
+    title: "Privacy Statement - HUAWEI Global"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:24Z"
+    verification_method: curl
+    notes: "Huawei Consumer 글로벌 개인정보처리방침."
+  - id: huawei-appgallery-age-rating
+    competitor: huawei
+    source_type: appstore_age_policy
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.huawei.com/consumer/en/doc/app/50125"
+    title: "Application Age Rating Standard - AppGallery Policy Center - HUAWEI Developers"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-26T16:34:37Z"
+    verification_method: stealth-web-fetcher (stealth)
+    notes: "Huawei AppGallery 앱 연령 등급 심사 기준(영문)."
+  - id: huawei-appgallery-dev
+    competitor: huawei
+    source_type: developer_docs
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.huawei.com/consumer/en/appgallery/"
+    title: "AppGallery (app distribution platform) - HUAWEI Developers"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-25T01:24:24Z"
+    verification_method: curl
+    notes: "Huawei AppGallery 개발자 포털."
+  - id: huawei-sg-sea
+    competitor: huawei
+    source_type: product_family
+    jurisdiction: SEA
+    jurisdiction_priority: secondary
+    country: SG
+    url: "https://consumer.huawei.com/sg/"
+    title: "HUAWEI Singapore"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:25Z"
+    verification_method: curl
+    notes: "Huawei 싱가포르(SEA) 공식 사이트."
+  - id: huawei-ae-mena
+    competitor: huawei
+    source_type: product_family
+    jurisdiction: MENA
+    jurisdiction_priority: secondary
+    country: AE
+    url: "https://consumer.huawei.com/ae-en/"
+    title: "HUAWEI UAE"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:25Z"
+    verification_method: curl
+    notes: "Huawei UAE(MENA) 영문 공식 사이트."
+  - id: huawei-latam
+    competitor: huawei
+    source_type: product_family
+    jurisdiction: LATAM
+    jurisdiction_priority: primary
+    country: LA
+    url: "https://consumer.huawei.com/latin/"
+    title: "HUAWEI Latin"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:25Z"
+    verification_method: curl
+    notes: "Huawei 남미(LATAM) 공식 사이트."
+  - id: samsung-newsroom-kr
+    competitor: samsung
+    source_type: newsroom
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://news.samsung.com/kr/"
+    title: "삼성전자 뉴스룸 – 공식 뉴스 채널"
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:25Z"
+    verification_method: curl
+    notes: "삼성전자 한국 뉴스룸 (자사 비교 기준 공개 문서)."
+  - id: samsung-newsroom-global
+    competitor: samsung
+    source_type: newsroom
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://news.samsung.com/global/"
+    title: "Samsung Global Newsroom – All the latest news, key facts and inspiring stories about Samsung Electronics."
+    cadence: daily
+    primary: true
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:25Z"
+    verification_method: curl
+    notes: "삼성전자 글로벌 뉴스룸 (자사 비교 기준 공개 문서)."
+  - id: samsung-privacy-global
+    competitor: samsung
+    source_type: policy_safety
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://privacy.samsung.com/"
+    title: "Samsung Privacy"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:26Z"
+    verification_method: curl
+    notes: "Samsung Privacy Portal (자사 공개 프라이버시 정책)."
+  - id: samsung-galaxy-store-dev
+    competitor: samsung
+    source_type: appstore_age_policy
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.samsung.com/galaxy-store"
+    title: "Galaxy Store | Samsung Developers"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:26Z"
+    verification_method: curl
+    notes: "Galaxy Store 개발자 정책 및 심사 안내 (자사 기준선)."
+  - id: samsung-galaxy-campus-kr
+    competitor: samsung
+    source_type: promotion
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.samsung.com/sec/galaxycampus/"
+    title: "갤럭시 캠퍼스"
+    cadence: weekly
+    primary: true
+    owner_role: marketing
+    verified_at: "2026-12-25T01:24:26Z"
+    verification_method: curl
+    notes: "삼성 갤럭시 캠퍼스 (한국 학생·교육 프로모션 비교 기준)."
+  - id: reg-kr-pipc
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.pipc.go.kr/"
+    title: "개인정보보호위원회"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:26Z"
+    verification_method: curl
+    notes: "한국 개인정보보호위원회(PIPC). 아동·청소년 개인정보 보호 가이드라인 및 처분."
+  - id: reg-kr-kcc
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.kcc.go.kr/user.do"
+    title: "방송미디어통신위원회 누리집"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:26Z"
+    verification_method: curl
+    notes: "한국 방송통신위원회(KCC). 청소년 유해정보 차단·앱마켓 규제."
+  - id: reg-kr-grac
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.grac.or.kr/"
+    title: "게임물관리위원회"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:26Z"
+    verification_method: curl
+    notes: "한국 게임물관리위원회(GRAC). 자체등급분류사업자·연령등급 규제."
+  - id: reg-us-ecfr-coppa
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312"
+    title: "eCFR :: 16 CFR Part 312 -- Children's Online Privacy Protection Rule (Coppa Rule)"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:27Z"
+    verification_method: curl
+    notes: "미국 연방규정집(eCFR) 16 CFR Part 312 — COPPA 법령 원문."
+  - id: reg-us-ftc-coppa
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa"
+    title: "Children's Online Privacy Protection Rule (\"COPPA\") | Federal Trade Commission"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-26T16:34:37Z"
+    verification_method: stealth-web-fetcher (fast)
+    notes: "미국 FTC COPPA 규칙 공식 포털."
+  - id: reg-us-ftc-press
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.ftc.gov/news-events/news/press-releases"
+    title: "Press Releases | Federal Trade Commission"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-26T16:34:37Z"
+    verification_method: stealth-web-fetcher (fast)
+    notes: "미국 FTC 보도자료(아동 프라이버시·빅테크 집행)."
+  - id: reg-us-cppa
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://cppa.ca.gov/"
+    title: "California Privacy Protection Agency (CPPA)"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:27Z"
+    verification_method: curl
+    notes: "미국 캘리포니아 개인정보보호청(CPPA). 주 단위 아동 데이터·연령 규제."
+  - id: reg-eu-ec-dsa
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: EU
+    jurisdiction_priority: primary
+    url: "https://digital-strategy.ec.europa.eu/en/policies/digital-services-act-package"
+    title: "The Digital Services Act | Shaping Europe’s digital future"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:27Z"
+    verification_method: curl
+    notes: "EU 집행위원회 DSA 패키지(미성년자 보호 가이드라인·연령 확인)."
+  - id: reg-eu-edpb
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: EU
+    jurisdiction_priority: primary
+    url: "https://www.edpb.europa.eu/edpb_en"
+    title: "Home | European Data Protection Board"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:27Z"
+    verification_method: curl
+    notes: "유럽정보보호이사회(EDPB). GDPR 제8조 아동 동의·연령 보증 지침."
+  - id: reg-eu-bik
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: EU
+    jurisdiction_priority: primary
+    url: "https://better-internet-for-kids.europa.eu/en"
+    title: "Home - Better Internet for Kids"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:27Z"
+    verification_method: curl
+    notes: "EU Better Internet for Kids(BIK+) 포털 및 연령 인증 블루프린트."
+  - id: reg-uk-gov-online-safety-act
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: UK
+    jurisdiction_priority: primary
+    country: GB
+    url: "https://www.gov.uk/government/collections/online-safety-act"
+    title: "Online Safety Act - GOV.UK"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:27Z"
+    verification_method: curl
+    notes: "영국 정부(GOV.UK) Online Safety Act 공식 정책·법령 모음."
+  - id: reg-latam-br-anpd
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: LATAM
+    jurisdiction_priority: primary
+    country: BR
+    url: "https://www.gov.br/anpd/pt-br"
+    title: "Agência Nacional de Proteção de Dados - Inicial"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:27Z"
+    verification_method: curl
+    notes: "브라질 개인정보보호당국(ANPD). LGPD 아동·청소년 데이터 처리 규제."
+  - id: reg-latam-br-mjsp-classind
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: LATAM
+    jurisdiction_priority: primary
+    country: BR
+    url: "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1"
+    title: "classind — Ministério da Justiça e Segurança Pública"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:28Z"
+    verification_method: curl
+    notes: "브라질 법무부(MJSP) Classificação Indicativa(연령 등급·디지털 아동 보호)."
+  - id: reg-sea-sg-imda-online-safety
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: SEA
+    jurisdiction_priority: secondary
+    country: SG
+    url: "https://www.imda.gov.sg/regulations-and-licensing-listing/content-standards-and-classification/standards-and-classification/online-safety"
+    title: "Architects of SG Digital Future | IMDA"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:28Z"
+    verification_method: curl
+    notes: "싱가포르 IMDA 온라인 안전 코드(앱스토어 연령 보증 코드 포함)."
+  - id: reg-sea-sg-pdpc
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: SEA
+    jurisdiction_priority: secondary
+    country: SG
+    url: "https://www.pdpc.gov.sg/"
+    title: "PDPC | Home"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:28Z"
+    verification_method: curl
+    notes: "싱가포르 개인정보보호위원회(PDPC). 아동 개인정보 가이드라인."
+  - id: reg-mena-ae-tdra
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: MENA
+    jurisdiction_priority: secondary
+    country: AE
+    url: "https://tdra.gov.ae/en/"
+    title: "TDRA"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:28Z"
+    verification_method: curl
+    notes: "UAE 통신디지털정부규제청(TDRA). 아동 디지털 안전 정책."
+  - id: reg-mena-sa-sdaia
+    competitor: regulator
+    source_type: regulator
+    jurisdiction: MENA
+    jurisdiction_priority: secondary
+    country: SA
+    url: "https://sdaia.gov.sa/en/default.aspx"
+    title: "Saudi Authority for Data and Artificial Intelligence"
+    cadence: weekly
+    primary: true
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:28Z"
+    verification_method: curl
+    notes: "사우디아라비아 데이터인공지능청(SDAIA). PDPL 개인정보 보호 규제."
+  - id: journalism-techcrunch-policy
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://techcrunch.com/category/government-policy/"
+    title: "Tech Policy & Government | TechCrunch"
+    cadence: weekly
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-25T01:24:29Z"
+    verification_method: curl
+    notes: "TechCrunch 정책·규제 섹션 (2차 교차 확인용)."
+  - id: journalism-iapp-news
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://iapp.org/news/"
+    title: "News | IAPP"
+    cadence: weekly
+    primary: false
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:30Z"
+    verification_method: curl
+    notes: "IAPP 글로벌 프라이버시·아동 데이터 규제 전문 뉴스 (2차 교차 확인용)."
+  - id: journalism-5rights-uk
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: UK
+    jurisdiction_priority: primary
+    country: GB
+    url: "https://5rightsfoundation.com/"
+    title: "5rights - Building the digital world that young people deserve"
+    cadence: weekly
+    primary: false
+    owner_role: legal
+    verified_at: "2026-12-25T01:24:30Z"
+    verification_method: curl
+    notes: "5Rights Foundation. 영국·EU·글로벌 아동 디지털 권리 정책 추적."
+  - id: journalism-9to5mac
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://9to5mac.com/"
+    title: "9to5Mac - Apple News & Mac Rumors Breaking All Day"
+    cadence: daily
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-26T16:45:35Z"
+    verification_method: manual_csv
+    notes: "Apple 전문 매체. iOS 베타·Screen Time·Family Sharing·연령 확인 조기 감지용(2차 출처)."
+  - id: journalism-9to5google
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://9to5google.com/"
+    title: "9to5Google - Google news, Pixel, Android, Gemini, Home, more"
+    cadence: daily
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-26T16:45:37Z"
+    verification_method: manual_csv
+    notes: "Google·Android 전문 매체. Family Link·Play 연령 정책·Gemini 아동 기능 조기 감지용(2차 출처)."
+  - id: journalism-macrumors
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.macrumors.com/"
+    title: "MacRumors: Apple News and Rumors"
+    cadence: daily
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-26T16:45:38Z"
+    verification_method: manual_csv
+    notes: "Apple 전문 매체. iOS/iPadOS/watchOS 베타 변경 및 앱스토어 규제 대응 조기 감지용(2차 출처)."
+  - id: journalism-techpolicypress
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://www.techpolicy.press/"
+    title: "Tech Policy Press - Technology and Democracy"
+    cadence: daily
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-26T16:45:40Z"
+    verification_method: manual_csv
+    notes: "글로벌 기술·아동 온라인 안전·플랫폼 규제 전문 매체(2차 교차 확인용)."
+  - id: journalism-theverge-policy
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://www.theverge.com/policy"
+    title: "Policy | The Verge"
+    cadence: daily
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-26T16:45:42Z"
+    verification_method: manual_csv
+    notes: "The Verge 기술 정책·규제 섹션. US/EU/UK 아동 안전 법안·집행 조기 감지용(2차 출처)."
+  - id: journalism-etnews-kr
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.etnews.com/"
+    title: "전자신문"
+    cadence: daily
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-26T16:45:44Z"
+    verification_method: manual_csv
+    notes: "한국 IT·정책 전문지. 방통위·개인정보위·국내 모바일/플랫폼 규제 조기 감지용(2차 출처)."
+  - id: journalism-bloter-kr
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: KR
+    jurisdiction_priority: primary
+    country: KR
+    url: "https://www.bloter.net/"
+    title: "블로터 - 편견없는 경제뉴스, 몰입하는 자본시장 정보"
+    cadence: daily
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-26T16:46:16Z"
+    verification_method: manual_csv
+    notes: "한국 IT·테크 전문지. 국내외 빅테크·플랫폼 정책·서비스 동향 조기 감지용(2차 출처)."
+  - id: apple-dev-age-assurance
+    competitor: apple
+    source_type: appstore_age_policy
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.apple.com/support/age-assurance/"
+    title: "Age assurance frameworks and updates - Support - Apple Developer"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-27T00:59:02Z"
+    verification_method: manual_csv
+    notes: "Apple 연령 보증 API(Declared Age Range API·PermissionKit) 및 국가별(TX·CA·BR·ID·UAE) 시행 일정 1차 허브."
+  - id: apple-dev-news
+    competitor: apple
+    source_type: developer_docs
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.apple.com/news/"
+    title: "News - Apple Developer"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-27T00:59:04Z"
+    verification_method: manual_csv
+    notes: "Apple Developer 공식 뉴스·정책 업데이트. 앱스토어 연령 보증·심사 변경 공지 1차 출처."
+  - id: google-play-age-signals-docs
+    competitor: google
+    source_type: appstore_age_policy
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.android.com/google/play/age-signals/overview"
+    title: "Play 연령 신호 개요 | Play Age Signals | Android Developers"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-27T00:59:07Z"
+    verification_method: manual_csv
+    notes: "Google Play Age Signals API 공식 개발자 문서. 연령 범주·보호자 승인·지역별 규제 대응 규격."
+  - id: xiaomi-global-developer
+    competitor: xiaomi
+    source_type: developer_docs
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://global.developer.mi.com/"
+    title: "Mi Developer"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-27T00:59:09Z"
+    verification_method: manual_csv
+    notes: "Xiaomi 글로벌 개발자 포털(GetApps·글로벌 서비스, CN 제외)."
+  - id: samsung-dev-blog
+    competitor: samsung
+    source_type: developer_docs
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://developer.samsung.com/blog"
+    title: "Blog | Samsung Developer"
+    cadence: weekly
+    primary: true
+    owner_role: product
+    verified_at: "2026-12-27T00:59:11Z"
+    verification_method: manual_csv
+    notes: "Samsung Developers 공식 블로그. Galaxy Store·One UI·SDK 정책 및 업데이트."

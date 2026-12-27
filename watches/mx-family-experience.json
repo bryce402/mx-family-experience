@@ -1,0 +1,496 @@
+{
+  "schema": "competitor-news-monitor/watch-contract",
+  "schema_version": 1,
+  "watch_slug": "mx-family-experience",
+  "watch_name": "MX Family Experience Intelligence",
+  "created_at": "2026-12-25T01:25:00Z",
+  "purpose": "Google·Apple·Xiaomi·Huawei 4사(및 자사 Samsung 공개 문서 비교 기준)의 아동·미성년자 보호 규제 대응과 가족 사용자 락인 경험(보호자 통제·가족 서비스·프로모션·마케팅) 동향을 상시 수집해 삼성전자 MX사업부 서비스 경험기획자에 주간 다이제스트로 전달한다.",
+  "audience": {
+    "primary": "삼성전자 MX사업부 서비스 경험기획자 (아동·미성년자·가족 경험 담당)",
+    "reading_context": "갤럭시 및 삼성 서비스의 아동·미성년자 규제 대응 보호 플로우 설계 및 가족 사용자 갤럭시 락인 전략 수립",
+    "language": "ko"
+  },
+  "watchlist": [
+    {
+      "company": "Google",
+      "canonical_name": "Google LLC (Alphabet Inc.)",
+      "domains": [
+        "blog.google",
+        "families.google",
+        "support.google.com",
+        "safety.google",
+        "policies.google.com",
+        "one.google.com",
+        "youtubekids.com",
+        "android-developers.googleblog.com"
+      ],
+      "products": [
+        "Android",
+        "Google Family Link",
+        "Google Play",
+        "Google One",
+        "YouTube Kids",
+        "Fitbit Ace LTE"
+      ],
+      "aliases": [
+        "구글",
+        "Alphabet",
+        "The Keyword"
+      ],
+      "geography": [
+        "GLOBAL",
+        "KR",
+        "US",
+        "EU",
+        "UK",
+        "LATAM",
+        "SEA",
+        "MENA"
+      ],
+      "languages": [
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "company": "Apple",
+      "canonical_name": "Apple Inc.",
+      "domains": [
+        "www.apple.com",
+        "support.apple.com",
+        "developer.apple.com"
+      ],
+      "products": [
+        "iOS",
+        "iPadOS",
+        "watchOS",
+        "Family Sharing",
+        "Screen Time",
+        "App Store",
+        "Apple One",
+        "Apple Watch For Your Kids",
+        "Communication Safety"
+      ],
+      "aliases": [
+        "애플",
+        "Apple Newsroom"
+      ],
+      "geography": [
+        "GLOBAL",
+        "KR",
+        "US",
+        "EU",
+        "UK",
+        "LATAM",
+        "SEA",
+        "MENA"
+      ],
+      "languages": [
+        "en",
+        "ko",
+        "es"
+      ]
+    },
+    {
+      "company": "Xiaomi",
+      "canonical_name": "Xiaomi Corporation",
+      "domains": [
+        "www.mi.com",
+        "privacy.mi.com",
+        "trust.mi.com"
+      ],
+      "products": [
+        "HyperOS",
+        "Xiaomi Account",
+        "Kids Space",
+        "GetApps",
+        "Xiaomi Smart Kids Watch"
+      ],
+      "aliases": [
+        "샤오미",
+        "Mi"
+      ],
+      "geography": [
+        "GLOBAL",
+        "KR",
+        "EU",
+        "UK",
+        "LATAM",
+        "SEA",
+        "MENA"
+      ],
+      "languages": [
+        "en",
+        "ko",
+        "es"
+      ]
+    },
+    {
+      "company": "Huawei",
+      "canonical_name": "Huawei Technologies Co., Ltd.",
+      "domains": [
+        "consumer.huawei.com",
+        "www.huawei.com",
+        "developer.huawei.com"
+      ],
+      "products": [
+        "HarmonyOS",
+        "EMUI",
+        "HUAWEI ID",
+        "Digital Balance",
+        "AppGallery",
+        "HUAWEI WATCH KIDS"
+      ],
+      "aliases": [
+        "화웨이",
+        "HUAWEI Consumer"
+      ],
+      "geography": [
+        "GLOBAL",
+        "EU",
+        "UK",
+        "LATAM",
+        "SEA",
+        "MENA"
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    {
+      "company": "Samsung",
+      "canonical_name": "Samsung Electronics Co., Ltd. (자사 공개 문서 비교 기준)",
+      "domains": [
+        "news.samsung.com",
+        "www.samsung.com",
+        "privacy.samsung.com",
+        "developer.samsung.com"
+      ],
+      "products": [
+        "Galaxy Smartphone",
+        "Galaxy Tab",
+        "Galaxy Watch",
+        "Samsung Account",
+        "Galaxy Watch for Kids",
+        "Galaxy Store"
+      ],
+      "aliases": [
+        "삼성전자",
+        "MX사업부",
+        "Galaxy"
+      ],
+      "geography": [
+        "GLOBAL",
+        "KR",
+        "US",
+        "EU",
+        "UK",
+        "LATAM",
+        "SEA",
+        "MENA"
+      ],
+      "languages": [
+        "ko",
+        "en"
+      ]
+    }
+  ],
+  "jurisdictions": {
+    "primary": [
+      "KR",
+      "US",
+      "EU",
+      "UK",
+      "LATAM"
+    ],
+    "secondary": [
+      "SEA",
+      "MENA"
+    ],
+    "global": [
+      "GLOBAL"
+    ],
+    "excluded": [
+      "CN"
+    ],
+    "exclusion_reason": "사용자 지시로 중국(CN) 관할권은 추적 대상에서 완전히 제외. 제외 소스의 도달 가능성 근거는 sources/verified.json의 excluded에만 남기되 수집·레지스트리·보고 대상에서 완전 배제한다.",
+    "country_scope": {
+      "KR": [
+        "KR"
+      ],
+      "US": [
+        "US"
+      ],
+      "EU": [
+        "EU",
+        "DE",
+        "FR",
+        "ES",
+        "IT",
+        "NL",
+        "IE"
+      ],
+      "UK": [
+        "GB"
+      ],
+      "LATAM": [
+        "BR",
+        "MX",
+        "CO",
+        "CL",
+        "AR"
+      ],
+      "SEA": [
+        "SG",
+        "ID",
+        "MY",
+        "TH",
+        "VN",
+        "PH"
+      ],
+      "MENA": [
+        "AE",
+        "SA",
+        "QA",
+        "EG"
+      ]
+    }
+  },
+  "event_categories": [
+    {
+      "id": "regulation_legislation",
+      "label": "법령·가이드라인 제개정",
+      "description": "아동·미성년자 온라인 안전, 연령 보증, 보호자 동의, 데이터 보호 관련 법령·시행령·공식 가이드라인 제개정",
+      "requires_primary_source": true
+    },
+    {
+      "id": "enforcement_action",
+      "label": "집행·제재",
+      "description": "규제기관의 과징금, 시정명령, 소송, 공식 조사 개시",
+      "requires_primary_source": true
+    },
+    {
+      "id": "age_assurance_policy",
+      "label": "연령 확인·앱스토어 정책",
+      "description": "OS·앱스토어 차원의 연령 보증 API, 연령 등급 체계, 심사 기준 변경",
+      "requires_primary_source": true
+    },
+    {
+      "id": "parental_control_product",
+      "label": "보호자 통제·자녀 계정 기능",
+      "description": "자녀 계정 생성, 보호자 동의 온보딩, 스크린타임, 커뮤니케이션 안전, AI 미성년자 보호 기능 출시·변경",
+      "requires_primary_source": true
+    },
+    {
+      "id": "family_ecosystem_lockin",
+      "label": "가족 서비스·구독·기기",
+      "description": "가족 요금제·구독 공유, 가족간 정보 공유, 키즈 콘텐츠, 키즈 워치·태블릿 등 가족 락인 경험 변화",
+      "requires_primary_source": true
+    },
+    {
+      "id": "promotion_marketing",
+      "label": "프로모션·마케팅·포지셔닝",
+      "description": "교육·학생 할인, 가족 번들 프로모션, 통신사 제휴, 아동 안전·가족 포지셔닝 캠페인",
+      "requires_primary_source": true
+    },
+    {
+      "id": "org_hiring_signal",
+      "label": "조직·채용 신호",
+      "description": "아동 안전·Trust & Safety·규제 대응 전담 조직 개편 및 채용 신호",
+      "requires_primary_source": true,
+      "confidence_cap": "low"
+    }
+  ],
+  "materiality_threshold": {
+    "scoring_dimensions": [
+      {
+        "id": "directness",
+        "label": "직접성",
+        "description": "아동·미성년자 보호 규제 대응 및 가족 사용자 락인 경험과의 직접 관련 정도"
+      },
+      {
+        "id": "source_authority",
+        "label": "출처 권위",
+        "description": "규제기관 원문·경쟁사 공식 발표(3), 공식 지원/개발자 문서(2), 전문 2차 매체 교차 확인(1), 단일 비공식 보도(0)"
+      },
+      {
+        "id": "novelty",
+        "label": "신규성",
+        "description": "기준선 대비 실제로 새로 발표·변경된 사실인지 여부"
+      },
+      {
+        "id": "market_impact",
+        "label": "시장·고객 영향",
+        "description": "모바일 기기·OS·앱스토어·가족 사용자 경험에 미치는 파급력"
+      },
+      {
+        "id": "strategic_relevance",
+        "label": "전략 관련성",
+        "description": "삼성전자 MX사업부의 보호 플로우 설계 또는 가족 락인 기획 의사결정에 영향을 주는 정도"
+      },
+      {
+        "id": "confidence",
+        "label": "확신도",
+        "description": "1차 원문 열람 및 독립 출처 교차 확인 수준"
+      }
+    ],
+    "scale": "각 차원 0-3 정수",
+    "include_rule": "source_authority >= 2 이고 (market_impact + strategic_relevance) >= 3 이며 confidence >= 2 인 이벤트만 다이제스트 본문(1~2장)에 싣는다.",
+    "primary_jurisdiction_boost": "주력 관할권(KR, US, EU, UK, LATAM)의 규제 집행 또는 OS·앱스토어 연령 정책 변경은 strategic_relevance에 +1 가산(상한 3)한다.",
+    "exclude_rules": [
+      "채용 공고만으로 제품·전략 출시를 단정하지 않는다 (confidence_cap: low, 6장 관찰 중으로 분류).",
+      "동일 사건의 신디케이트 재보도·단순 인용 기사는 1건으로 접는다.",
+      "원문을 열람하지 못하고 검색 스니펫만 확인된 항목은 본문에 싣지 않는다.",
+      "제외 관할권(CN) 전용 발표 및 소스는 본문에 싣지 않는다."
+    ],
+    "silence_rule": "material 이벤트가 0건이면 다이제스트를 발송하지 않는다. 단, 커버리지 공백과 실행 기록은 내부 로그 및 run_history에 남긴다."
+  },
+  "cadence": {
+    "newsroom_sweep": "daily",
+    "newsroom_time_local": "09:00",
+    "digest": "weekly",
+    "digest_day": "monday",
+    "digest_time_local": "09:00",
+    "timezone": "Asia/Seoul",
+    "search_overlap_hours": 48
+  },
+  "source_registry": {
+    "path": "sources/registry.yaml",
+    "verification_log": "sources/verified.json",
+    "total_sources": 81,
+    "by_jurisdiction": {
+      "EU": 3,
+      "GLOBAL": 35,
+      "KR": 12,
+      "LATAM": 5,
+      "MENA": 4,
+      "SEA": 4,
+      "UK": 4,
+      "US": 14
+    },
+    "by_source_type": {
+      "ad_library": 1,
+      "appstore_age_policy": 7,
+      "developer_docs": 6,
+      "family_plan": 2,
+      "family_service": 4,
+      "journalism": 10,
+      "newsroom": 10,
+      "policy_safety": 8,
+      "product_family": 9,
+      "promotion": 7,
+      "regulator": 17
+    },
+    "source_hierarchy": [
+      "1. 규제기관 공식 법령·가이드라인·집행 보도자료",
+      "2. 경쟁사(및 자사) 공식 뉴스룸·정책 원문·앱스토어 심사 기준",
+      "3. 경쟁사(및 자사) 공식 제품·지원·개발자 문서",
+      "4. 전문 프라이버시/정책 저널리즘(교차 확인용 2차 소스)"
+    ],
+    "known_access_constraints": [
+      "Cloudflare 403 차단 (직접 curl 실패, 헤드리스 렌더링 또는 대체 공식 경로 필요): UK Ofcom, UK ICO, Malaysia MCMC",
+      "JS 셸/SPA (직접 curl에서 빈 제목 또는 'Document' 반환, 헤드리스 브라우저 필요): Google Ads Transparency Center, Huawei AppGallery Age Rating Doc",
+      "HTTP 404 또는 경로 개편/차단: US FTC 일부 경로 (eCFR 16 CFR Part 312로 법령 원문 대체 확보)",
+      "네트워크 타임아웃(20s 초과): Colombia SIC, Saudi CST"
+    ],
+    "failure_semantics": "소스 실패는 뉴스가 없다는 뜻이 아니라 커버리지 미확인이다."
+  },
+  "last_cutoff": "2026-12-25T04:38:43Z",
+  "cutoff_advance_rule": "성공적으로 커버된 소스에 대해서만 cutoff를 전진시킨다. 실패한 소스의 cutoff는 그대로 두어 다음 틱이 재시도하게 한다.",
+  "coverage_state": {
+    "as_of": "2026-12-25T04:38:43Z",
+    "sources_total": 81,
+    "sources_covered": 81,
+    "coverage_gaps": [
+      "huawei-digital-balance-support",
+      "reg-uk-ofcom-online-safety",
+      "reg-uk-ico-childrens-code",
+      "reg-latam-co-sic",
+      "reg-sea-my-mcmc",
+      "reg-mena-sa-cst",
+      "samsung-svc-kr-child",
+      "samsung-privacy-global"
+    ]
+  },
+  "deduplication": {
+    "key": "underlying_event",
+    "collapse": [
+      "신디케이트 재보도",
+      "재작성 기사",
+      "URL 변형",
+      "보도자료 인용 기사"
+    ],
+    "rule": "한 발표·사건은 보도 기사 수와 무관하게 1회만 등장하며, 가장 권위 있는 1차 소스를 대표 출처로 삼는다."
+  },
+  "digest_template": "templates/changelog-template.md",
+  "changelog_index": "changelog/CHANGELOG.md",
+  "changelog_dir": "changelog",
+  "live_docs": {
+    "dashboard": "live/latest-status.md",
+    "regulatory_matrix": "live/regulatory-matrix.md",
+    "service_benchmark": "live/service-benchmark.md",
+    "promotions_marketing": "live/promotions-marketing.md"
+  },
+  "event_doc_routing": {
+    "regulation_legislation": [
+      "live/latest-status.md",
+      "live/regulatory-matrix.md"
+    ],
+    "enforcement_action": [
+      "live/latest-status.md",
+      "live/regulatory-matrix.md"
+    ],
+    "age_assurance_policy": [
+      "live/latest-status.md",
+      "live/regulatory-matrix.md",
+      "live/service-benchmark.md"
+    ],
+    "parental_control_product": [
+      "live/latest-status.md",
+      "live/service-benchmark.md",
+      "live/regulatory-matrix.md"
+    ],
+    "family_ecosystem_lockin": [
+      "live/latest-status.md",
+      "live/service-benchmark.md"
+    ],
+    "promotion_marketing": [
+      "live/latest-status.md",
+      "live/promotions-marketing.md"
+    ],
+    "org_hiring_signal": [
+      "changelog/CHANGELOG.md"
+    ]
+  },
+  "live_status_template": "templates/live-status-template.md",
+  "live_status_archive_dir": "live/history",
+  "output_language": "ko",
+  "citation_rule": "모든 이벤트에 1차 소스 URL과 확인 시각(UTC)을 붙인다. 원문을 열지 못한 항목은 싣지 않는다. 문서 자체의 ### Sources 목록과 본문 [n] 인용이 1:1로 일치해야 한다.",
+  "constraints": [
+    "공개 정보만 사용",
+    "로그인 우회·페이월 강제 통과·robots.txt 무시 금지",
+    "제외 관할권(CN) 소스 수집 및 본문 인용 금지",
+    "자사(Samsung) 기능도 공식 공개 문서 기준으로만 서술",
+    "보호자 단말 아동모드(Samsung Kids) 및 스마트홈(SmartThings)은 보고서 전체에서 배제",
+    "Executive Summary(live/latest-status.md)는 규제 및 아동·청소년 보호 관련 내용만 수록"
+  ],
+  "run_history": [
+    {
+      "run_at_utc": "2026-12-25T04:38:43Z",
+      "run_type": "first_full_sweep",
+      "prev_cutoff": null,
+      "new_cutoff": "2026-12-25T04:38:43Z",
+      "sources_covered": 69,
+      "sources_failed_external": 12,
+      "material_events": 12,
+      "changelog_path": "changelog/2026-12-25-initial.md",
+      "updated_live_docs": [
+        "live/latest-status.md",
+        "live/regulatory-matrix.md",
+        "live/service-benchmark.md",
+        "live/promotions-marketing.md"
+      ]
+    }
+  ]
+}

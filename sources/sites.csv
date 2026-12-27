@@ -1,0 +1,92 @@
+﻿active,id,target,region,source_type,cadence,url,title,notes,country,primary,owner_role,last_status
+Y,google-blog-global,google,GLOBAL,newsroom,daily,https://blog.google/,News from Google | Google Product and Technology News and Stories,Google 공식 블로그(The Keyword). 글로벌 제품·안전 정책 발표 1차 소스.,,Y,strategy,OK
+Y,google-blog-kr,google,KR,newsroom,daily,https://blog.google/intl/ko-kr/,Google Korea Blog | 구글코리아 블로그,Google 한국 공식 블로그. 한국 규제·아동 안전·가족 기능 발표.,KR,Y,strategy,OK
+Y,google-family-link-global,google,GLOBAL,product_family,weekly,https://families.google/familylink/,Google Family Link: 가족의 안전과 자녀 보호 기능을 위한 도구,Google Family Link 공식 제품 페이지. 자녀 보호 기능 및 업데이트.,,Y,product,OK
+Y,google-family-link-kr,google,KR,product_family,weekly,https://families.google/intl/ko/familylink/,Google Family Link: 가족의 안전과 자녀 보호 기능을 위한 도구,Google Family Link 한국어 공식 페이지.,KR,Y,product,OK
+Y,google-families-support-child-account,google,GLOBAL,family_service,weekly,https://support.google.com/families/answer/7101025,Family Link 시작하기 - Google For Families 고객센터,Google 자녀 계정 생성 및 보호자 동의 지원 문서.,,Y,product,OK
+Y,google-safety-families,google,GLOBAL,policy_safety,weekly,https://safety.google/families/,Google의 자녀 보호 기능 및 Family Link - 안전 센터,Google Safety Center 가족·아동 안전 허브.,,Y,legal,OK
+Y,google-privacy-policy,google,GLOBAL,policy_safety,weekly,https://policies.google.com/privacy,개인정보처리방침 – 개인정보 보호 및 약관 – Google,Google 개인정보처리방침 원문.,,Y,legal,OK
+Y,google-play-families-policy,google,GLOBAL,appstore_age_policy,weekly,https://support.google.com/googleplay/android-developer/answer/9893335,Google Play 가족 정책 - Play Console 고객센터,Google Play Families 정책 및 연령 대상 심사 기준.,,Y,legal,OK
+Y,google-play-content-ratings,google,GLOBAL,appstore_age_policy,weekly,https://support.google.com/googleplay/answer/6209544,Google Play에 게시된 앱과 게임의 콘텐츠 등급 - Google Play 고객센터,Google Play 국가별 앱·게임 콘텐츠 연령 등급 기준.,,Y,product,OK
+Y,google-one-plans,google,GLOBAL,family_plan,weekly,https://one.google.com/about/plans,클라우드 스토리지 업그레이드를 위한 요금제 및 가격 책정 - Google One,Google One 가족 공유 요금제 및 가격 정책.,,Y,marketing,OK
+Y,google-youtube-kids,google,GLOBAL,family_service,weekly,https://www.youtubekids.com/,YouTube Kids,YouTube Kids 공식 서비스 페이지.,,Y,product,OK
+Y,google-ads-transparency,google,GLOBAL,ad_library,weekly,https://adstransparency.google.com/,광고 투명성 센터 (Google Ads Transparency Center),Google Ads Transparency Center. 가족·키즈 캠페인 광고 라이브러리.,,Y,marketing,OK
+Y,google-android-dev-blog,google,GLOBAL,developer_docs,weekly,https://android-developers.googleblog.com/,Android Developers Blog,Android Developers 공식 블로그. OS 연령 신호·보호자 API 변경사항.,,Y,product,OK
+Y,apple-newsroom-us,apple,US,newsroom,daily,https://www.apple.com/newsroom/,Newsroom - Apple,Apple Newsroom(미국). 글로벌·미국 공식 발표 1차 소스.,US,Y,strategy,OK
+Y,apple-newsroom-kr,apple,KR,newsroom,daily,https://www.apple.com/kr/newsroom/,Newsroom - Apple (KR),Apple Newsroom(한국).,KR,Y,strategy,OK
+Y,apple-newsroom-uk,apple,UK,newsroom,daily,https://www.apple.com/uk/newsroom/,Newsroom - Apple (UK),Apple Newsroom(영국).,GB,Y,strategy,OK
+Y,apple-newsroom-latam,apple,LATAM,newsroom,daily,https://www.apple.com/la/newsroom/,Newsroom - Apple (LA),Apple Newsroom(남미 스페인어권).,LA,Y,strategy,OK
+Y,apple-families-us,apple,US,product_family,weekly,https://www.apple.com/families/,Child Safety - Apple,Apple Families 공식 제품 페이지. 자녀 보호·가족 공유 포지셔닝.,US,Y,product,OK
+Y,apple-families-kr,apple,KR,product_family,weekly,https://www.apple.com/kr/families/,자녀 안전 - Apple (KR),Apple 가족 기능 한국어 공식 페이지.,KR,Y,product,OK
+Y,apple-family-sharing-us,apple,US,family_service,weekly,https://www.apple.com/family-sharing/,Family Sharing - Apple,Apple Family Sharing(가족 공유) 상세 안내 페이지.,US,Y,product,OK
+Y,apple-one-us,apple,US,family_plan,weekly,https://www.apple.com/apple-one/,Apple One - Apple,Apple One 가족·프리미어 번들 요금제.,US,Y,marketing,OK
+Y,apple-child-safety,apple,GLOBAL,policy_safety,weekly,https://www.apple.com/child-safety/,Child Safety - Apple,Apple Child Safety(Communication Safety 등 아동 보호 기술·정책).,,Y,legal,OK
+Y,apple-support-parental-controls,apple,GLOBAL,product_family,weekly,https://support.apple.com/en-us/105121,Set up parental controls to manage your child's iPhone or iPad - Apple Support,Apple 공식 지원 문서: iPhone/iPad 보호자 통제 및 Screen Time.,,Y,product,OK
+Y,apple-support-child-account,apple,GLOBAL,family_service,weekly,https://support.apple.com/en-us/102617,Create an Apple Account for your child or teen - Apple Support,Apple 공식 지원 문서: 자녀용 Apple Account 생성.,,Y,product,OK
+Y,apple-appstore-review-guidelines,apple,GLOBAL,appstore_age_policy,weekly,https://developer.apple.com/app-store/review/guidelines/,App Review Guidelines - Apple Developer,Apple App Store Review Guidelines (Kids 카테고리·연령 등급·심사 규칙).,,Y,legal,OK
+Y,apple-familycontrols-docs,apple,GLOBAL,developer_docs,weekly,https://developer.apple.com/documentation/familycontrols,Family Controls | Apple Developer Documentation,Apple FamilyControls 프레임워크 개발자 문서.,,Y,product,OK
+Y,apple-edu-store-us,apple,US,promotion,weekly,https://www.apple.com/us-edu/store,Education Pricing and Student Discounts - Education - Apple,Apple 미국 교육 할인 스토어.,US,Y,marketing,OK
+Y,xiaomi-privacy-global,xiaomi,GLOBAL,policy_safety,weekly,https://privacy.mi.com/all/en_US/,Privacy at Xiaomi,Xiaomi 글로벌 개인정보처리방침(아동 개인정보 보호 조항 포함).,,Y,legal,OK
+Y,xiaomi-trust-center,xiaomi,GLOBAL,policy_safety,weekly,https://trust.mi.com/,Xiaomi Trust Center,Xiaomi Trust Center. 글로벌 보안·프라이버시·컴플라이언스 공지.,,Y,legal,OK
+Y,xiaomi-hyperos-global,xiaomi,GLOBAL,product_family,weekly,https://www.mi.com/global/hyperos/,HyperOS4 - Xiaomi Global,Xiaomi HyperOS 글로벌 공식 제품 페이지.,,Y,product,OK
+Y,xiaomi-global-discover,xiaomi,GLOBAL,newsroom,daily,https://www.mi.com/global/discover/list,Discover | Xiaomi Global,Xiaomi 글로벌 Discover/뉴스룸.,,Y,strategy,OK
+Y,xiaomi-kr-store,xiaomi,KR,promotion,weekly,https://www.mi.com/kr/,Xiaomi® Korea | Xiaomi 공식 웹사이트,Xiaomi 한국 공식 사이트 및 프로모션.,KR,Y,marketing,OK
+Y,xiaomi-uk-site,xiaomi,UK,promotion,weekly,https://www.mi.com/uk/,"Xiaomi® UK | Buy Mobiles, Watches, Smart Electronics Online",Xiaomi 영국 공식 사이트.,GB,Y,marketing,OK
+Y,xiaomi-mx-latam,xiaomi,LATAM,promotion,weekly,https://www.mi.com/mx/,Xiaomi México Oficial- Descubre tu nuevo celular aquí,Xiaomi 멕시코(LATAM) 공식 사이트.,MX,Y,marketing,OK
+Y,xiaomi-sg-sea,xiaomi,SEA,promotion,weekly,https://www.mi.com/sg/,Xiaomi Singapore | Xiaomi Official Website,Xiaomi 싱가포르(SEA) 공식 사이트.,SG,Y,marketing,OK
+Y,xiaomi-ae-mena,xiaomi,MENA,promotion,weekly,https://www.mi.com/ae/,Xiaomi® United Arab Emirates | Xiaomi Official Online,Xiaomi UAE(MENA) 공식 사이트.,AE,Y,marketing,OK
+Y,huawei-newsroom-global,huawei,GLOBAL,newsroom,daily,https://consumer.huawei.com/en/press/news/,HUAWEI News - HUAWEI Global,Huawei Consumer 글로벌 공식 뉴스룸.,,Y,strategy,OK
+Y,huawei-trust-center,huawei,GLOBAL,policy_safety,weekly,https://www.huawei.com/en/trust-center,Trust Center - Huawei,Huawei Trust Center 글로벌 보안·프라이버시 허브.,,Y,legal,OK
+Y,huawei-privacy-policy-global,huawei,GLOBAL,policy_safety,weekly,https://consumer.huawei.com/en/privacy/privacy-policy/,Privacy Statement - HUAWEI Global,Huawei Consumer 글로벌 개인정보처리방침.,,Y,legal,OK
+Y,huawei-appgallery-age-rating,huawei,GLOBAL,appstore_age_policy,weekly,https://developer.huawei.com/consumer/en/doc/app/50125,Application Age Rating Standard - AppGallery Policy Center - HUAWEI Developers,Huawei AppGallery 앱 연령 등급 심사 기준(영문).,,Y,legal,OK
+Y,huawei-appgallery-dev,huawei,GLOBAL,developer_docs,weekly,https://developer.huawei.com/consumer/en/appgallery/,AppGallery (app distribution platform) - HUAWEI Developers,Huawei AppGallery 개발자 포털.,,Y,product,OK
+Y,huawei-digital-balance-support,huawei,GLOBAL,product_family,weekly,https://consumer.huawei.com/en/support/content/en-us15762333/,,Huawei Digital Balance(스크린타임·보호자 통제) 공식 지원 문서.,,Y,product,FAILED: dead_url_redirects_to_search (No search matches)
+Y,huawei-sg-sea,huawei,SEA,product_family,weekly,https://consumer.huawei.com/sg/,HUAWEI Singapore,Huawei 싱가포르(SEA) 공식 사이트.,SG,Y,marketing,OK
+Y,huawei-ae-mena,huawei,MENA,product_family,weekly,https://consumer.huawei.com/ae-en/,HUAWEI UAE,Huawei UAE(MENA) 영문 공식 사이트.,AE,Y,marketing,OK
+Y,huawei-latam,huawei,LATAM,product_family,weekly,https://consumer.huawei.com/latin/,HUAWEI Latin,Huawei 남미(LATAM) 공식 사이트.,LA,Y,marketing,OK
+Y,samsung-newsroom-kr,samsung,KR,newsroom,daily,https://news.samsung.com/kr/,삼성전자 뉴스룸 – 공식 뉴스 채널,삼성전자 한국 뉴스룸 (자사 비교 기준 공개 문서).,KR,Y,strategy,OK
+Y,samsung-newsroom-global,samsung,GLOBAL,newsroom,daily,https://news.samsung.com/global/,"Samsung Global Newsroom – All the latest news, key facts and inspiring stories about Samsung Electronics.",삼성전자 글로벌 뉴스룸 (자사 비교 기준 공개 문서).,,Y,strategy,OK
+N,samsung-kids-kr,samsung,KR,family_service,weekly,https://www.samsung.com/sec/apps/samsung-kids/,Samsung Kids | 앱 & 서비스 | Samsung 대한민국,Samsung Kids 한국 공식 페이지 (자사 기준선).,KR,Y,product,DISABLED
+N,samsung-kids-us,samsung,US,family_service,weekly,https://www.samsung.com/us/apps/samsung-kids/,Samsung Kids | Apps & Services | Samsung US,Samsung Kids 미국 공식 페이지 (자사 기준선).,US,Y,product,DISABLED
+N,samsung-kids-uk,samsung,UK,family_service,weekly,https://www.samsung.com/uk/apps/samsung-kids/,Samsung Kids | Apps & Services | Samsung UK,Samsung Kids 영국 공식 페이지 (자사 기준선).,GB,Y,product,DISABLED
+N,samsung-smartthings-kr,samsung,KR,product_family,weekly,https://www.samsung.com/sec/apps/smartthings/,"편리한 일상의 시작, 이렇게 쉬운 SmartThings로! | Samsung 대한민국",SmartThings 한국 공식 페이지 (가족 위치·기기 공유 비교 기준).,KR,Y,product,DISABLED
+Y,samsung-privacy-global,samsung,GLOBAL,policy_safety,weekly,https://privacy.samsung.com/,Samsung Privacy,Samsung Privacy Portal (자사 공개 프라이버시 정책).,,Y,legal,OK
+Y,samsung-galaxy-store-dev,samsung,GLOBAL,appstore_age_policy,weekly,https://developer.samsung.com/galaxy-store,Galaxy Store | Samsung Developers,Galaxy Store 개발자 정책 및 심사 안내 (자사 기준선).,,Y,legal,OK
+Y,samsung-galaxy-campus-kr,samsung,KR,promotion,weekly,https://www.samsung.com/sec/galaxycampus/,갤럭시 캠퍼스,삼성 갤럭시 캠퍼스 (한국 학생·교육 프로모션 비교 기준).,KR,Y,marketing,OK
+Y,reg-kr-pipc,regulator,KR,regulator,weekly,https://www.pipc.go.kr/,개인정보보호위원회,한국 개인정보보호위원회(PIPC). 아동·청소년 개인정보 보호 가이드라인 및 처분.,KR,Y,legal,OK
+Y,reg-kr-kcc,regulator,KR,regulator,weekly,https://www.kcc.go.kr/user.do,방송미디어통신위원회 누리집,한국 방송통신위원회(KCC). 청소년 유해정보 차단·앱마켓 규제.,KR,Y,legal,OK
+Y,reg-kr-grac,regulator,KR,regulator,weekly,https://www.grac.or.kr/,게임물관리위원회,한국 게임물관리위원회(GRAC). 자체등급분류사업자·연령등급 규제.,KR,Y,legal,OK
+Y,reg-us-ecfr-coppa,regulator,US,regulator,weekly,https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312,eCFR :: 16 CFR Part 312 -- Children's Online Privacy Protection Rule (Coppa Rule),미국 연방규정집(eCFR) 16 CFR Part 312 — COPPA 법령 원문.,US,Y,legal,OK
+Y,reg-us-ftc-coppa,regulator,US,regulator,weekly,https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa,"Children's Online Privacy Protection Rule (""COPPA"") | Federal Trade Commission",미국 FTC COPPA 규칙 공식 포털.,US,Y,legal,OK
+Y,reg-us-ftc-press,regulator,US,regulator,weekly,https://www.ftc.gov/news-events/news/press-releases,Press Releases | Federal Trade Commission,미국 FTC 보도자료(아동 프라이버시·빅테크 집행).,US,Y,legal,OK
+Y,reg-us-cppa,regulator,US,regulator,weekly,https://cppa.ca.gov/,California Privacy Protection Agency (CPPA),미국 캘리포니아 개인정보보호청(CPPA). 주 단위 아동 데이터·연령 규제.,US,Y,legal,OK
+Y,reg-eu-ec-dsa,regulator,EU,regulator,weekly,https://digital-strategy.ec.europa.eu/en/policies/digital-services-act-package,The Digital Services Act | Shaping Europe’s digital future,EU 집행위원회 DSA 패키지(미성년자 보호 가이드라인·연령 확인).,,Y,legal,OK
+Y,reg-eu-edpb,regulator,EU,regulator,weekly,https://www.edpb.europa.eu/edpb_en,Home | European Data Protection Board,유럽정보보호이사회(EDPB). GDPR 제8조 아동 동의·연령 보증 지침.,,Y,legal,OK
+Y,reg-eu-bik,regulator,EU,regulator,weekly,https://better-internet-for-kids.europa.eu/en,Home - Better Internet for Kids,EU Better Internet for Kids(BIK+) 포털 및 연령 인증 블루프린트.,,Y,legal,OK
+Y,reg-uk-gov-online-safety-act,regulator,UK,regulator,weekly,https://www.gov.uk/government/collections/online-safety-act,Online Safety Act - GOV.UK,영국 정부(GOV.UK) Online Safety Act 공식 정책·법령 모음.,GB,Y,legal,OK
+Y,reg-uk-ofcom-online-safety,regulator,UK,regulator,weekly,https://www.ofcom.org.uk/online-safety,,영국 Ofcom 온라인안전법(Online Safety Act) 및 아동 보호 코드.,GB,Y,legal,FAILED: HTTP 403
+Y,reg-uk-ico-childrens-code,regulator,UK,regulator,weekly,https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/,,영국 ICO Children's Code(Age Appropriate Design Code) 공식 가이드.,GB,Y,legal,FAILED: HTTP 403
+Y,reg-latam-br-anpd,regulator,LATAM,regulator,weekly,https://www.gov.br/anpd/pt-br,Agência Nacional de Proteção de Dados - Inicial,브라질 개인정보보호당국(ANPD). LGPD 아동·청소년 데이터 처리 규제.,BR,Y,legal,OK
+Y,reg-latam-br-mjsp-classind,regulator,LATAM,regulator,weekly,https://www.gov.br/mj/pt-br/assuntos/seus-direitos/classificacao-1,classind — Ministério da Justiça e Segurança Pública,브라질 법무부(MJSP) Classificação Indicativa(연령 등급·디지털 아동 보호).,BR,Y,legal,OK
+Y,reg-latam-co-sic,regulator,LATAM,regulator,weekly,https://www.sic.gov.co/,,콜롬비아 상공감독청(SIC). 개인정보 및 아동 데이터 보호 감독.,CO,Y,legal,FAILED: ERR_CONNECTION_TIMED_OUT (curl & Chromium stealth)
+Y,reg-sea-sg-imda-online-safety,regulator,SEA,regulator,weekly,https://www.imda.gov.sg/regulations-and-licensing-listing/content-standards-and-classification/standards-and-classification/online-safety,Architects of SG Digital Future | IMDA,싱가포르 IMDA 온라인 안전 코드(앱스토어 연령 보증 코드 포함).,SG,Y,legal,OK
+Y,reg-sea-sg-pdpc,regulator,SEA,regulator,weekly,https://www.pdpc.gov.sg/,PDPC | Home,싱가포르 개인정보보호위원회(PDPC). 아동 개인정보 가이드라인.,SG,Y,legal,OK
+Y,reg-sea-my-mcmc,regulator,SEA,regulator,weekly,https://www.mcmc.gov.my/en/home,,말레이시아 통신멀티미디어위원회(MCMC). 미성년자 온라인 안전 규제.,MY,Y,legal,FAILED: HTTP 403
+Y,reg-mena-ae-tdra,regulator,MENA,regulator,weekly,https://tdra.gov.ae/en/,TDRA,UAE 통신디지털정부규제청(TDRA). 아동 디지털 안전 정책.,AE,Y,legal,OK
+Y,reg-mena-sa-sdaia,regulator,MENA,regulator,weekly,https://sdaia.gov.sa/en/default.aspx,Saudi Authority for Data and Artificial Intelligence,사우디아라비아 데이터인공지능청(SDAIA). PDPL 개인정보 보호 규제.,SA,Y,legal,OK
+Y,reg-mena-sa-cst,regulator,MENA,regulator,weekly,https://www.cst.gov.sa/en/Pages/default.aspx,,사우디아라비아 통신우주기술위원회(CST). 디지털 콘텐츠·아동 온라인 보호.,SA,Y,legal,FAILED: ERR_CONNECTION_TIMED_OUT (curl & Chromium stealth)
+Y,journalism-techcrunch-policy,journalism,US,journalism,weekly,https://techcrunch.com/category/government-policy/,Tech Policy & Government | TechCrunch,TechCrunch 정책·규제 섹션 (2차 교차 확인용).,US,N,strategy,OK
+Y,journalism-iapp-news,journalism,GLOBAL,journalism,weekly,https://iapp.org/news/,News | IAPP,IAPP 글로벌 프라이버시·아동 데이터 규제 전문 뉴스 (2차 교차 확인용).,,N,legal,OK
+Y,journalism-5rights-uk,journalism,UK,journalism,weekly,https://5rightsfoundation.com/,5rights - Building the digital world that young people deserve,5Rights Foundation. 영국·EU·글로벌 아동 디지털 권리 정책 추적.,GB,N,legal,OK
+Y,journalism-9to5mac,journalism,US,journalism,daily,https://9to5mac.com/,9to5Mac - Apple News & Mac Rumors Breaking All Day,Apple 전문 매체. iOS 베타·Screen Time·Family Sharing·연령 확인 조기 감지용(2차 출처).,US,N,strategy,OK
+Y,journalism-9to5google,journalism,US,journalism,daily,https://9to5google.com/,"9to5Google - Google news, Pixel, Android, Gemini, Home, more",Google·Android 전문 매체. Family Link·Play 연령 정책·Gemini 아동 기능 조기 감지용(2차 출처).,US,N,strategy,OK
+Y,journalism-macrumors,journalism,US,journalism,daily,https://www.macrumors.com/,MacRumors: Apple News and Rumors,Apple 전문 매체. iOS/iPadOS/watchOS 베타 변경 및 앱스토어 규제 대응 조기 감지용(2차 출처).,US,N,strategy,OK
+Y,journalism-techpolicypress,journalism,GLOBAL,journalism,daily,https://www.techpolicy.press/,Tech Policy Press - Technology and Democracy,글로벌 기술·아동 온라인 안전·플랫폼 규제 전문 매체(2차 교차 확인용).,,N,strategy,OK
+Y,journalism-theverge-policy,journalism,US,journalism,daily,https://www.theverge.com/policy,Policy | The Verge,The Verge 기술 정책·규제 섹션. US/EU/UK 아동 안전 법안·집행 조기 감지용(2차 출처).,US,N,strategy,OK
+Y,journalism-etnews-kr,journalism,KR,journalism,daily,https://www.etnews.com/,전자신문,한국 IT·정책 전문지. 방통위·개인정보위·국내 모바일/플랫폼 규제 조기 감지용(2차 출처).,KR,N,strategy,OK
+Y,journalism-bloter-kr,journalism,KR,journalism,daily,https://www.bloter.net/,"블로터 - 편견없는 경제뉴스, 몰입하는 자본시장 정보",한국 IT·테크 전문지. 국내외 빅테크·플랫폼 정책·서비스 동향 조기 감지용(2차 출처).,KR,N,strategy,OK
+Y,apple-dev-age-assurance,apple,GLOBAL,appstore_age_policy,weekly,https://developer.apple.com/support/age-assurance/,Age assurance frameworks and updates - Support - Apple Developer,Apple 연령 보증 API(Declared Age Range API·PermissionKit) 및 국가별(TX·CA·BR·ID·UAE) 시행 일정 1차 허브.,,Y,product,OK
+Y,apple-dev-news,apple,GLOBAL,developer_docs,weekly,https://developer.apple.com/news/,News - Apple Developer,Apple Developer 공식 뉴스·정책 업데이트. 앱스토어 연령 보증·심사 변경 공지 1차 출처.,,Y,product,OK
+Y,google-play-age-signals-docs,google,GLOBAL,appstore_age_policy,weekly,https://developer.android.com/google/play/age-signals/overview,Play 연령 신호 개요 | Play Age Signals | Android Developers,Google Play Age Signals API 공식 개발자 문서. 연령 범주·보호자 승인·지역별 규제 대응 규격.,,Y,product,OK
+Y,xiaomi-global-developer,xiaomi,GLOBAL,developer_docs,weekly,https://global.developer.mi.com/,Mi Developer,"Xiaomi 글로벌 개발자 포털(GetApps·글로벌 서비스, CN 제외).",,Y,product,OK
+Y,samsung-dev-blog,samsung,GLOBAL,developer_docs,weekly,https://developer.samsung.com/blog,Blog | Samsung Developer,Samsung Developers 공식 블로그. Galaxy Store·One UI·SDK 정책 및 업데이트.,,Y,product,OK (unprobed)

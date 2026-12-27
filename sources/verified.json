@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-27T00:59:11Z",
+  "counts": {
+    "candidates_total": 89,
+    "passed": 81,
+    "failures": 6,
+    "excluded": 2,
+    "invariant_check_ok": true
+  },
+  "by_jurisdiction_passed": {
+    "EU": 3,
+    "GLOBAL": 35,
+    "KR": 12,
+    "LATAM": 5,
+    "MENA": 4,
+    "SEA": 4,
+    "UK": 4,
+    "US": 14
+  },
+  "by_competitor_passed": {
+    "apple": 16,
+    "google": 14,
+    "huawei": 8,
+    "journalism": 10,
+    "regulator": 17,
+    "samsung": 6,
+    "xiaomi": 10
+  },
+  "by_source_type_passed": {
+    "ad_library": 1,
+    "appstore_age_policy": 7,
+    "developer_docs": 6,
+    "family_plan": 2,
+    "family_service": 4,
+    "journalism": 10,
+    "newsroom": 10,
+    "policy_safety": 8,
+    "product_family": 9,
+    "promotion": 7,
+    "regulator": 17
+  },
+  "failures": [
+    {
+      "id": "huawei-digital-balance-support",
+      "competitor": "huawei",
+      "jurisdiction": "GLOBAL",
+      "source_type": "product_family",
+      "url": "https://consumer.huawei.com/en/support/content/en-us15762333/",
+      "http_status": 200,
+      "body_bytes": 148267,
+      "title": "Search | HUAWEI Support Global",
+      "failure_reason": "dead_url_redirects_to_search (No search matches)",
+      "checked_at": "2026-12-26T16:34:37Z"
+    },
+    {
+      "id": "reg-uk-ofcom-online-safety",
+      "competitor": "regulator",
+      "jurisdiction": "UK",
+      "source_type": "regulator",
+      "url": "https://www.ofcom.org.uk/online-safety",
+      "http_status": 403,
+      "body_bytes": 5386,
+      "title": "Just a moment...",
+      "failure_reason": "HTTP 403",
+      "checked_at": "2026-12-25T01:24:27Z"
+    },
+    {
+      "id": "reg-uk-ico-childrens-code",
+      "competitor": "regulator",
+      "jurisdiction": "UK",
+      "source_type": "regulator",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/",
+      "http_status": 403,
+      "body_bytes": 5595,
+      "title": "Just a moment...",
+      "failure_reason": "HTTP 403",
+      "checked_at": "2026-12-25T01:24:27Z"
+    },
+    {
+      "id": "reg-latam-co-sic",
+      "competitor": "regulator",
+      "jurisdiction": "LATAM",
+      "source_type": "regulator",
+      "url": "https://www.sic.gov.co/",
+      "http_status": null,
+      "body_bytes": 0,
+      "title": "",
+      "failure_reason": "ERR_CONNECTION_TIMED_OUT (curl & Chromium stealth)",
+      "checked_at": "2026-12-26T16:34:37Z"
+    },
+    {
+      "id": "reg-sea-my-mcmc",
+      "competitor": "regulator",
+      "jurisdiction": "SEA",
+      "source_type": "regulator",
+      "url": "https://www.mcmc.gov.my/en/home",
+      "http_status": 403,
+      "body_bytes": 5661,
+      "title": "Attention Required! | Cloudflare",
+      "failure_reason": "HTTP 403",
+      "checked_at": "2026-12-25T01:24:28Z"
+    },
+    {
+      "id": "reg-mena-sa-cst",
+      "competitor": "regulator",
+      "jurisdiction": "MENA",
+      "source_type": "regulator",
+      "url": "https://www.cst.gov.sa/en/Pages/default.aspx",
+      "http_status": null,
+      "body_bytes": 0,
+      "title": "",
+      "failure_reason": "ERR_CONNECTION_TIMED_OUT (curl & Chromium stealth)",
+      "checked_at": "2026-12-26T16:34:37Z"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "xiaomi-cn-excluded-sample",
+      "competitor": "xiaomi",
+      "jurisdiction": "CN",
+      "url": "https://privacy.mi.com/all/zh_CN/",
+      "exclusion_reason": "사용자 지시로 중국(CN) 관할권 완전 제외 — 레지스트리 및 본문 인용 금지",
+      "reachability_probe": {
+        "http_status": 200,
+        "body_bytes": 65936,
+        "title": "小米隐私",
+        "reachable": true,
+        "checked_at": "2026-12-25T01:24:24Z"
+      }
+    },
+    {
+      "id": "huawei-cn-excluded-sample",
+      "competitor": "huawei",
+      "jurisdiction": "CN",
+      "url": "https://consumer.huawei.com/cn/support/",
+      "exclusion_reason": "사용자 지시로 중국(CN) 관할권 완전 제외 — 레지스트리 및 본문 인용 금지",
+      "reachability_probe": {
+        "http_status": 200,
+        "body_bytes": 165105,
+        "title": "服务与支持-华为官方售后服务 | 华为官网",
+        "reachable": true,
+        "checked_at": "2026-12-25T01:24:25Z"
+      }
+    }
+  ]
+}

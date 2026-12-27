@@ -1,0 +1,14 @@
+# Local scratch and transient files
+tmp/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Atomic contract backups & runtime tick logs
+watches/*.bak-*
+changelog/pending/
+changelog/tick-runner.log
+
+# OS noise
+.DS_Store
+Thumbs.db
