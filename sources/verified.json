@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:59:11Z",
+  "generated_at": "2026-12-27T03:23:55Z",
   "counts": {
-    "candidates_total": 89,
-    "passed": 81,
+    "candidates_total": 93,
+    "passed": 85,
     "failures": 6,
     "excluded": 2,
     "invariant_check_ok": true
   },
   "by_jurisdiction_passed": {
     "EU": 3,
-    "GLOBAL": 35,
+    "GLOBAL": 38,
     "KR": 12,
     "LATAM": 5,
     "MENA": 4,
     "SEA": 4,
     "UK": 4,
-    "US": 14
+    "US": 15
   },
   "by_competitor_passed": {
     "apple": 16,
     "google": 14,
     "huawei": 8,
-    "journalism": 10,
+    "journalism": 14,
     "regulator": 17,
     "samsung": 6,
     "xiaomi": 10
@@ -33,7 +33,7 @@
     "developer_docs": 6,
     "family_plan": 2,
     "family_service": 4,
-    "journalism": 10,
+    "journalism": 14,
     "newsroom": 10,
     "policy_safety": 8,
     "product_family": 9,

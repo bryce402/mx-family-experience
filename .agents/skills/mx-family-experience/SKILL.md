@@ -24,6 +24,7 @@ Python 3 standard library only (zero third-party pip dependencies).
 - **Live master reports (`live/`)**:
   - [live/latest-status.md](../../../live/latest-status.md) — `Executive Summary` (규제 및 아동·청소년 보호 전용)
   - [live/regulatory-matrix.md](../../../live/regulatory-matrix.md) — `경쟁사 규제대응 현황` (9개 축 + 역인덱스)
+  - [live/regulation-tracker.md](../../../live/regulation-tracker.md) — `규제 트래커` (4개 글로벌 트래커 종합 · 삼성 제조사/서비스 하이라이트)
   - [live/service-benchmark.md](../../../live/service-benchmark.md) — `경쟁사 가족 서비스 BM` (S1~S7)
   - [live/promotions-marketing.md](../../../live/promotions-marketing.md) — `경쟁사 마케팅 BM`
 - **Backup snapshots**: `live/history/YYYY-MM-DD-*.md`

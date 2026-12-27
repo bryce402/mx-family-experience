@@ -52,6 +52,7 @@ def main() -> int:
         "sources/verified.json",
         "live/latest-status.md",
         "live/regulatory-matrix.md",
+        "live/regulation-tracker.md",
         "live/service-benchmark.md",
         "live/promotions-marketing.md",
         "docs/index.html",

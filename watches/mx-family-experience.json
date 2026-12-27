@@ -358,16 +358,16 @@
   "source_registry": {
     "path": "sources/registry.yaml",
     "verification_log": "sources/verified.json",
-    "total_sources": 81,
+    "total_sources": 85,
     "by_jurisdiction": {
       "EU": 3,
-      "GLOBAL": 35,
+      "GLOBAL": 38,
       "KR": 12,
       "LATAM": 5,
       "MENA": 4,
       "SEA": 4,
       "UK": 4,
-      "US": 14
+      "US": 15
     },
     "by_source_type": {
       "ad_library": 1,
@@ -375,7 +375,7 @@
       "developer_docs": 6,
       "family_plan": 2,
       "family_service": 4,
-      "journalism": 10,
+      "journalism": 14,
       "newsroom": 10,
       "policy_safety": 8,
       "product_family": 9,
@@ -400,8 +400,8 @@
   "cutoff_advance_rule": "성공적으로 커버된 소스에 대해서만 cutoff를 전진시킨다. 실패한 소스의 cutoff는 그대로 두어 다음 틱이 재시도하게 한다.",
   "coverage_state": {
     "as_of": "2026-12-25T04:38:43Z",
-    "sources_total": 81,
-    "sources_covered": 81,
+    "sources_total": 85,
+    "sources_covered": 85,
     "coverage_gaps": [
       "huawei-digital-balance-support",
       "reg-uk-ofcom-online-safety",
@@ -429,21 +429,25 @@
   "live_docs": {
     "dashboard": "live/latest-status.md",
     "regulatory_matrix": "live/regulatory-matrix.md",
+    "regulation_tracker": "live/regulation-tracker.md",
     "service_benchmark": "live/service-benchmark.md",
     "promotions_marketing": "live/promotions-marketing.md"
   },
   "event_doc_routing": {
     "regulation_legislation": [
       "live/latest-status.md",
-      "live/regulatory-matrix.md"
+      "live/regulatory-matrix.md",
+      "live/regulation-tracker.md"
     ],
     "enforcement_action": [
       "live/latest-status.md",
-      "live/regulatory-matrix.md"
+      "live/regulatory-matrix.md",
+      "live/regulation-tracker.md"
     ],
     "age_assurance_policy": [
       "live/latest-status.md",
       "live/regulatory-matrix.md",
+      "live/regulation-tracker.md",
       "live/service-benchmark.md"
     ],
     "parental_control_product": [

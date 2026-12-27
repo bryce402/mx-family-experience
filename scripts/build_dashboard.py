@@ -191,7 +191,89 @@ def render_reg_filter_bar(row_count: int) -> str:
 """
 
 
-def markdown_to_html(md_text: str, tab_id: str, enable_reg_filter: bool = False) -> tuple[str, dict[str, int]]:
+def extract_tracker_region(raw_cell: str) -> str:
+    plain = re.sub(r"[*_`]", "", raw_cell).strip().upper()
+    for code in ("US", "EU", "UK", "LATAM", "APAC", "KR", "SEA", "MENA", "GLOBAL"):
+        if plain.startswith(code):
+            return code
+    return "OTHER"
+
+
+def extract_tracker_stage(raw_cell: str) -> str:
+    plain = re.sub(r"[*_`]", "", raw_cell).strip()
+    if "시행 중" in plain:
+        return "시행 중"
+    if "시행 임박" in plain or "제정" in plain:
+        return "시행 임박·제정"
+    return "입법·제안"
+
+
+def extract_tracker_impact(raw_cell: str) -> tuple[str, str]:
+    plain = re.sub(r"[*_`]", "", raw_cell).strip()
+    if "제조사" in plain or "OS" in plain or "앱스토어" in plain:
+        return "oem", "제조사·OS·앱스토어"
+    if "앱·서비스" in plain or "AI" in plain:
+        return "service", "앱·서비스·AI"
+    return "indirect", "간접·모니터링"
+
+
+def render_tracker_filter_bar(rows: list[list[str]]) -> str:
+    total = len(rows)
+    oem_cnt = sum(1 for r in rows if extract_tracker_impact(r[4])[0] == "oem")
+    svc_cnt = sum(1 for r in rows if extract_tracker_impact(r[4])[0] == "service")
+    ind_cnt = sum(1 for r in rows if extract_tracker_impact(r[4])[0] == "indirect")
+    direct_cnt = oem_cnt + svc_cnt
+
+    impacts = [
+        ("all", f"전체 ({total})"),
+        ("direct", f"삼성 직접 대응 ({direct_cnt})"),
+        ("oem", f"제조사·OS·앱스토어 ({oem_cnt})"),
+        ("service", f"앱·서비스·AI ({svc_cnt})"),
+        ("indirect", f"간접·모니터링 ({ind_cnt})"),
+    ]
+    regions = ["전체", "US", "EU", "UK", "LATAM", "APAC", "KR", "SEA", "GLOBAL"]
+    stages = ["전체", "시행 중", "시행 임박·제정", "입법·제안"]
+
+    impact_btns = "".join(
+        f'<button type="button" class="filter-chip{" is-active" if k == "all" else ""}" '
+        f'data-tracker-impact="{k}">{lbl}</button>'
+        for k, lbl in impacts
+    )
+    reg_btns = "".join(
+        f'<button type="button" class="filter-chip{" is-active" if r == "전체" else ""}" '
+        f'data-tracker-region="{r}">{r}</button>'
+        for r in regions
+    )
+    stage_btns = "".join(
+        f'<button type="button" class="filter-chip{" is-active" if s == "전체" else ""}" '
+        f'data-tracker-stage="{s}">{s}</button>'
+        for s in stages
+    )
+    return f"""
+<div class="filter-panel" id="tracker-filter-panel">
+  <div class="filter-row">
+    <span class="filter-label">삼성 대응</span>
+    <div class="filter-chips">{impact_btns}</div>
+  </div>
+  <div class="filter-row">
+    <span class="filter-label">권역</span>
+    <div class="filter-chips">{reg_btns}</div>
+  </div>
+  <div class="filter-row">
+    <span class="filter-label">단계</span>
+    <div class="filter-chips">{stage_btns}</div>
+    <span class="filter-count" id="tracker-row-count">표시 중: {total} / {total}건</span>
+  </div>
+</div>
+"""
+
+
+def markdown_to_html(
+    md_text: str,
+    tab_id: str,
+    enable_reg_filter: bool = False,
+    enable_tracker_filter: bool = False,
+) -> tuple[str, dict[str, int]]:
     """Convert a markdown document to structured HTML and return stats."""
     lines = md_text.splitlines()
     out: list[str] = []
@@ -291,12 +373,29 @@ def markdown_to_html(md_text: str, tab_id: str, enable_reg_filter: bool = False)
                 and "권역" in headers[0]
                 and "Apple" in headers[4]
             )
+            is_tracker_table = (
+                enable_tracker_filter
+                and len(headers) == 7
+                and "권역" in headers[0]
+                and "삼성 영향" in headers[4]
+            )
             if is_reg_matrix:
                 stats["reg_rows"] = len(rows)
                 out.append(render_reg_filter_bar(len(rows)))
+            elif is_tracker_table:
+                stats["tracker_rows"] = len(rows)
+                out.append(render_tracker_filter_bar(rows))
 
-            table_cls = "data-table reg-matrix-table" if is_reg_matrix else "data-table"
-            table_attr = ' id="reg-matrix-table" data-reg-table="true"' if is_reg_matrix else ""
+            if is_reg_matrix:
+                table_cls = "data-table reg-matrix-table"
+                table_attr = ' id="reg-matrix-table" data-reg-table="true"'
+            elif is_tracker_table:
+                table_cls = "data-table tracker-table"
+                table_attr = ' id="global-tracker-table" data-tracker-table="true"'
+            else:
+                table_cls = "data-table"
+                table_attr = ""
+
             thead_cells = []
             for col_idx, h_cell in enumerate(headers):
                 col_attr = f' data-col-idx="{col_idx}"'
@@ -310,11 +409,30 @@ def markdown_to_html(md_text: str, tab_id: str, enable_reg_filter: bool = False)
                     reg_code = extract_region_code(row[0])
                     stage_code = extract_stage_code(row[2])
                     tr_attrs = f' data-region="{reg_code}" data-stage="{stage_code}"'
+                elif is_tracker_table:
+                    t_reg = extract_tracker_region(row[0])
+                    t_stage = extract_tracker_stage(row[3])
+                    t_imp_key, _ = extract_tracker_impact(row[4])
+                    tr_attrs = (
+                        f' class="impact-row-{t_imp_key}" '
+                        f'data-t-region="{t_reg}" data-t-stage="{t_stage}" data-t-impact="{t_imp_key}"'
+                    )
                 tds = []
                 for col_idx, cell in enumerate(row):
                     cell_html = render_inline(cell, tab_id, in_table=True)
                     if is_reg_matrix and col_idx == 2:
                         cell_html = render_stage_badge(cell_html, extract_stage_code(cell))
+                    elif is_tracker_table and col_idx == 3:
+                        t_stage_lbl = extract_tracker_stage(cell)
+                        stage_cls = (
+                            "stage-enforced"
+                            if t_stage_lbl == "시행 중"
+                            else ("stage-pre" if t_stage_lbl == "시행 임박·제정" else "stage-upcoming")
+                        )
+                        cell_html = f'<span class="stage-pill {stage_cls}">{t_stage_lbl}</span><div class="stage-detail">{cell_html}</div>'
+                    elif is_tracker_table and col_idx == 4:
+                        imp_key, imp_lbl = extract_tracker_impact(cell)
+                        cell_html = f'<span class="impact-pill impact-{imp_key}">{imp_lbl}</span>'
                     col_attr = f' data-col-idx="{col_idx}"'
                     tds.append(f"<td{col_attr}>{cell_html}</td>")
                 tbody_rows.append(f"<tr{tr_attrs}>" + "".join(tds) + "</tr>")
@@ -898,6 +1016,89 @@ a:hover {
   background: var(--accent-blue-soft);
 }
 
+/* Global Regulation Tracker Samsung Highlights */
+.tracker-table tr.impact-row-oem td:first-child {
+  box-shadow: inset 4px 0 0 var(--accent-blue);
+}
+
+.tracker-table tr.impact-row-oem td {
+  background: #f5f9ff;
+}
+
+.tracker-table tr.impact-row-oem:hover td {
+  background: #ebf3fe;
+}
+
+.tracker-table tr.impact-row-service td:first-child {
+  box-shadow: inset 4px 0 0 var(--ink-primary);
+}
+
+.tracker-table tr.impact-row-service td {
+  background: #fbfbfc;
+}
+
+.impact-pill {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.impact-oem {
+  background: var(--accent-blue);
+  color: #ffffff;
+}
+
+.impact-service {
+  background: var(--ink-primary);
+  color: #ffffff;
+}
+
+.impact-indirect {
+  background: var(--bg-parchment);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Tracker Section 1 Highlight Tables (1.1 OEM / 1.2 Service / 1.3 Indirect) */
+[data-panel="tracker"] h3[id*="11-최우선"] {
+  color: var(--accent-blue);
+}
+
+[data-panel="tracker"] h3[id*="11-최우선"] + .table-wrap {
+  border-color: #b7d7f7;
+  border-top: 3px solid var(--accent-blue);
+}
+
+[data-panel="tracker"] h3[id*="11-최우선"] + .table-wrap th {
+  background: var(--accent-blue-soft);
+  color: var(--ink-primary);
+}
+
+[data-panel="tracker"] h3[id*="12-우선"] + .table-wrap {
+  border-top: 3px solid var(--ink-primary);
+}
+
+[data-panel="tracker"] h3[id*="11-최우선"] + .table-wrap td:nth-child(4),
+[data-panel="tracker"] h3[id*="12-우선"] + .table-wrap td:nth-child(4),
+[data-panel="tracker"] h3[id*="13-간접"] + .table-wrap td:nth-child(4) {
+  min-width: 240px;
+}
+
+[data-panel="tracker"] h3[id*="11-최우선"] + .table-wrap td:nth-child(5),
+[data-panel="tracker"] h3[id*="12-우선"] + .table-wrap td:nth-child(5),
+[data-panel="tracker"] h3[id*="13-간접"] + .table-wrap td:nth-child(5) {
+  min-width: 240px;
+  font-weight: 400;
+  background: #fafafa;
+}
+
+[data-panel="tracker"] h3[id*="11-최우선"] + .table-wrap td:nth-child(5) {
+  background: #f5f9ff;
+}
+
 /* Badges */
 .stage-pill {
   display: inline-block;
@@ -1192,6 +1393,67 @@ JS_SCRIPT = """
     });
   });
 
+  // Global regulation tracker filters (Tracker tab)
+  var trackerTable = document.getElementById('global-tracker-table');
+  var activeTImpact = 'all';
+  var activeTRegion = '전체';
+  var activeTStage = '전체';
+
+  function updateTrackerTable() {
+    if (!trackerTable) return;
+    var query = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var rows = Array.prototype.slice.call(trackerTable.querySelectorAll('tbody tr'));
+    var visible = 0;
+
+    rows.forEach(function (tr) {
+      var imp = tr.getAttribute('data-t-impact');
+      var iMatch = activeTImpact === 'all' ||
+        (activeTImpact === 'direct' && (imp === 'oem' || imp === 'service')) ||
+        imp === activeTImpact;
+      var rMatch = activeTRegion === '전체' || tr.getAttribute('data-t-region') === activeTRegion;
+      var sMatch = activeTStage === '전체' || tr.getAttribute('data-t-stage') === activeTStage;
+      var qMatch = !query || tr.textContent.toLowerCase().indexOf(query) !== -1;
+      var show = iMatch && rMatch && sMatch && qMatch;
+      tr.classList.toggle('is-hidden', !show);
+      if (show) visible += 1;
+    });
+
+    var countEl = document.getElementById('tracker-row-count');
+    if (countEl) {
+      countEl.textContent = '표시 중: ' + visible + ' / ' + rows.length + '건';
+    }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tracker-impact]'), function (btn) {
+    btn.addEventListener('click', function () {
+      activeTImpact = btn.getAttribute('data-tracker-impact');
+      Array.prototype.forEach.call(document.querySelectorAll('[data-tracker-impact]'), function (b) {
+        b.classList.toggle('is-active', b === btn);
+      });
+      updateTrackerTable();
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tracker-region]'), function (btn) {
+    btn.addEventListener('click', function () {
+      activeTRegion = btn.getAttribute('data-tracker-region');
+      Array.prototype.forEach.call(document.querySelectorAll('[data-tracker-region]'), function (b) {
+        b.classList.toggle('is-active', b === btn);
+      });
+      updateTrackerTable();
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tracker-stage]'), function (btn) {
+    btn.addEventListener('click', function () {
+      activeTStage = btn.getAttribute('data-tracker-stage');
+      Array.prototype.forEach.call(document.querySelectorAll('[data-tracker-stage]'), function (b) {
+        b.classList.toggle('is-active', b === btn);
+      });
+      updateTrackerTable();
+    });
+  });
+
   // Search filter across tables in active panel
   function applySearch() {
     var query = (searchInput && searchInput.value || '').trim().toLowerCase();
@@ -1201,12 +1463,14 @@ JS_SCRIPT = """
     var panelId = activePanel.getAttribute('data-panel');
     if (panelId === 'dashboard') {
       updateRegTable();
+    } else if (panelId === 'tracker') {
+      updateTrackerTable();
     } else if (panelId === 'methodology') {
       updateSourceTable();
     }
 
     var otherRows = Array.prototype.slice.call(
-      activePanel.querySelectorAll('table:not(#reg-matrix-table):not(#source-registry-table) tbody tr')
+      activePanel.querySelectorAll('table:not(#reg-matrix-table):not(#global-tracker-table):not(#source-registry-table) tbody tr')
     );
     otherRows.forEach(function (tr) {
       var show = !query || tr.textContent.toLowerCase().indexOf(query) !== -1;
@@ -1573,19 +1837,25 @@ def build_html(project_root: Path) -> str:
     )
 
     tab_specs = [
-        ("dashboard", "Executive Summary", project_root / "live" / "latest-status.md", True),
-        ("regulatory", "경쟁사 규제대응 현황", project_root / "live" / "regulatory-matrix.md", False),
-        ("benchmark", "경쟁사 가족 서비스 BM", project_root / "live" / "service-benchmark.md", False),
-        ("promotions", "경쟁사 마케팅 BM", project_root / "live" / "promotions-marketing.md", False),
+        ("dashboard", "Executive Summary", project_root / "live" / "latest-status.md", True, False),
+        ("regulatory", "경쟁사 규제대응 현황", project_root / "live" / "regulatory-matrix.md", False, False),
+        ("tracker", "규제 트래커", project_root / "live" / "regulation-tracker.md", False, True),
+        ("benchmark", "경쟁사 가족 서비스 BM", project_root / "live" / "service-benchmark.md", False, False),
+        ("promotions", "경쟁사 마케팅 BM", project_root / "live" / "promotions-marketing.md", False, False),
     ]
 
     rendered_tabs: list[tuple[str, str, str]] = []
     reg_rows_count = 0
 
-    for tab_id, tab_label, md_path, is_dash in tab_specs:
+    for tab_id, tab_label, md_path, is_dash, is_tracker in tab_specs:
         if not md_path.exists():
             raise FileNotFoundError(f"Required markdown file not found: {md_path}")
-        body_html, stats = markdown_to_html(md_path.read_text(encoding="utf-8"), tab_id, enable_reg_filter=is_dash)
+        body_html, stats = markdown_to_html(
+            md_path.read_text(encoding="utf-8"),
+            tab_id,
+            enable_reg_filter=is_dash,
+            enable_tracker_filter=is_tracker,
+        )
         if is_dash:
             reg_rows_count = stats["reg_rows"]
         rendered_tabs.append((tab_id, tab_label, body_html))

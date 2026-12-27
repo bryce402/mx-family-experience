@@ -1,7 +1,7 @@
 # MX Family Experience Intelligence — Verified Source Registry
 # Only sources that passed strict reachability verification (HTTP 200 + >500 bytes + non-empty title) are included.
 schema_version: 1
-generated_at: "2026-12-27T00:59:11Z"
+generated_at: "2026-12-27T03:23:55Z"
 verified_by: "scripts/verify_sources.py (curl)"
 verification_log: "sources/verified.json"
 
@@ -1112,3 +1112,56 @@ sources:
     verified_at: "2026-12-27T00:59:11Z"
     verification_method: manual_csv
     notes: "Samsung Developers 공식 블로그. Galaxy Store·One UI·SDK 정책 및 업데이트."
+  - id: tracker-childsafety-netlify
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://childsafety-tracker.netlify.app/"
+    title: "Global Child Safety & Social Media Policy Tracker"
+    cadence: weekly
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-27T03:23:49Z"
+    verification_method: manual_csv
+    notes: "글로벌 98개 관할권 아동 온라인 안전 법안·소송·시행일 캘린더 트래커(Maia Levy Daniel, 2차 종합)."
+  - id: tracker-sm-age-render
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://social-media-age-tracker.onrender.com/"
+    title: "Global Social Media Age Restriction Tracker | Tech Policy Press"
+    cadence: weekly
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-27T03:23:51Z"
+    verification_method: manual_csv
+    notes: "Tech Policy Press 글로벌 61개국 미성년자 SNS 연령 제한·입법 현황 트래커(2차 종합)."
+  - id: tracker-lawsignals
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: US
+    jurisdiction_priority: primary
+    country: US
+    url: "https://lawsignals.com/childrens-online-safety"
+    title: "Children's Online Safety Law Tracker: Age Verification Bills"
+    cadence: weekly
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-27T03:23:53Z"
+    verification_method: manual_csv
+    notes: "LawSignals 미국 53개 관할권 616개 법안(제조사·OS 연령 신호 API·앱스토어·AI 챗봇 포함) 트래커(2차 종합)."
+  - id: tracker-civitera
+    competitor: journalism
+    source_type: journalism
+    jurisdiction: GLOBAL
+    jurisdiction_priority: global
+    url: "https://www.civitera.ai/child-safety/regulatory"
+    title: "Child Safety — Regulatory Context | CIVITERA"
+    cadence: weekly
+    primary: false
+    owner_role: strategy
+    verified_at: "2026-12-27T03:23:55Z"
+    verification_method: manual_csv
+    notes: "CIVITERA 글로벌 6대 공통 규제 수렴 요건 및 주요 관할권(AU·EU·UK·US·SG·CA) 정책 분석(2차 종합)."
